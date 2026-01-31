@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="id">
- <head>
+
+<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SQL Learning Hub</title>
@@ -15,52 +16,52 @@
       min-height: 100%;
       height: 100%;
     }
-    
+
     html {
       height: 100%;
     }
-    
+
     .container {
       max-width: 1200px;
       margin: 0 auto;
       padding: 40px 20px;
     }
-    
+
     .header {
       text-align: center;
       color: #ffffff;
       margin-bottom: 50px;
     }
-    
+
     .header h1 {
       font-size: 48px;
       margin: 0 0 10px 0;
       font-weight: 700;
-      text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
     }
-    
+
     .header p {
       font-size: 20px;
       margin: 0;
       opacity: 0.95;
     }
-    
+
     .nav-tabs {
       display: flex;
       gap: 10px;
       margin-bottom: 30px;
-      background: rgba(255,255,255,0.1);
+      background: rgba(255, 255, 255, 0.1);
       padding: 10px;
       border-radius: 15px;
       backdrop-filter: blur(10px);
       flex-wrap: wrap;
     }
-    
+
     .tab-button {
       flex: 1;
       min-width: 150px;
       padding: 15px 25px;
-      background: rgba(255,255,255,0.2);
+      background: rgba(255, 255, 255, 0.2);
       border: 2px solid transparent;
       border-radius: 10px;
       color: #ffffff;
@@ -69,40 +70,47 @@
       cursor: pointer;
       transition: all 0.3s ease;
     }
-    
+
     .tab-button:hover {
-      background: rgba(255,255,255,0.3);
+      background: rgba(255, 255, 255, 0.3);
       transform: translateY(-2px);
     }
-    
+
     .tab-button.active {
       background: #ffffff;
       color: #667eea;
       border-color: #ffffff;
     }
-    
+
     .content-area {
       background: #ffffff;
       border-radius: 20px;
       padding: 40px;
-      box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
       min-height: 500px;
     }
-    
+
     .tab-content {
       display: none;
     }
-    
+
     .tab-content.active {
       display: block;
       animation: fadeIn 0.5s ease;
     }
-    
+
     @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(10px); }
-      to { opacity: 1; transform: translateY(0); }
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
-    
+
     .section-title {
       font-size: 32px;
       color: #667eea;
@@ -111,37 +119,37 @@
       border-bottom: 3px solid #667eea;
       padding-bottom: 10px;
     }
-    
+
     .material-section {
       margin-bottom: 40px;
     }
-    
+
     .material-section h3 {
       font-size: 24px;
       color: #333333;
       margin: 25px 0 15px 0;
       font-weight: 600;
     }
-    
+
     .material-section p {
       font-size: 16px;
       color: #555555;
       line-height: 1.8;
       margin: 10px 0;
     }
-    
+
     .material-section ul {
       margin: 15px 0;
       padding-left: 25px;
     }
-    
+
     .material-section li {
       font-size: 16px;
       color: #555555;
       line-height: 1.8;
       margin: 8px 0;
     }
-    
+
     .code-block {
       background: #2d2d2d;
       color: #f8f8f2;
@@ -154,21 +162,21 @@
       line-height: 1.6;
       border-left: 4px solid #667eea;
     }
-    
+
     .code-block .keyword {
       color: #ff79c6;
       font-weight: bold;
     }
-    
+
     .code-block .string {
       color: #f1fa8c;
     }
-    
+
     .code-block .comment {
       color: #6272a4;
       font-style: italic;
     }
-    
+
     .example-box {
       background: #f0f4ff;
       border-left: 4px solid #667eea;
@@ -176,18 +184,18 @@
       margin: 20px 0;
       border-radius: 8px;
     }
-    
+
     .example-box h4 {
       margin: 0 0 15px 0;
       color: #667eea;
       font-size: 18px;
       font-weight: 600;
     }
-    
+
     .practice-section {
       margin-bottom: 30px;
     }
-    
+
     .schema-box {
       background: #fff9e6;
       border: 2px solid #ffd700;
@@ -195,14 +203,14 @@
       border-radius: 10px;
       margin: 20px 0;
     }
-    
+
     .schema-box h4 {
       margin: 0 0 15px 0;
       color: #d4a017;
       font-size: 20px;
       font-weight: 600;
     }
-    
+
     .table-schema {
       background: #ffffff;
       padding: 15px;
@@ -210,14 +218,14 @@
       margin: 15px 0;
       border: 1px solid #e0e0e0;
     }
-    
+
     .table-schema h5 {
       margin: 0 0 10px 0;
       color: #333333;
       font-size: 16px;
       font-weight: 600;
     }
-    
+
     .exercise-card {
       background: #ffffff;
       border: 2px solid #e0e0e0;
@@ -226,26 +234,26 @@
       margin: 20px 0;
       transition: all 0.3s ease;
     }
-    
+
     .exercise-card:hover {
       border-color: #667eea;
-      box-shadow: 0 5px 15px rgba(102,126,234,0.2);
+      box-shadow: 0 5px 15px rgba(102, 126, 234, 0.2);
     }
-    
+
     .exercise-card h4 {
       margin: 0 0 15px 0;
       color: #667eea;
       font-size: 20px;
       font-weight: 600;
     }
-    
+
     .exercise-card p {
       margin: 10px 0;
       color: #555555;
       font-size: 16px;
       line-height: 1.6;
     }
-    
+
     .difficulty-badge {
       display: inline-block;
       padding: 5px 15px;
@@ -254,22 +262,22 @@
       font-weight: 600;
       margin-bottom: 10px;
     }
-    
+
     .difficulty-easy {
       background: #d4edda;
       color: #155724;
     }
-    
+
     .difficulty-medium {
       background: #fff3cd;
       color: #856404;
     }
-    
+
     .difficulty-hard {
       background: #f8d7da;
       color: #721c24;
     }
-    
+
     .hint-button {
       background: #667eea;
       color: #ffffff;
@@ -282,12 +290,12 @@
       margin-top: 10px;
       transition: all 0.3s ease;
     }
-    
+
     .hint-button:hover {
       background: #5568d3;
       transform: translateY(-2px);
     }
-    
+
     .hint-content {
       display: none;
       background: #e8f4f8;
@@ -296,448 +304,909 @@
       margin-top: 10px;
       border-left: 4px solid #17a2b8;
     }
-    
+
     .hint-content.show {
       display: block;
       animation: slideDown 0.3s ease;
     }
-    
+
     @keyframes slideDown {
-      from { opacity: 0; max-height: 0; }
-      to { opacity: 1; max-height: 500px; }
+      from {
+        opacity: 0;
+        max-height: 0;
+      }
+
+      to {
+        opacity: 1;
+        max-height: 500px;
+      }
     }
   </style>
-  <style>@view-transition { navigation: auto; }</style>
+  <style>
+    @view-transition {
+      navigation: auto;
+    }
+  </style>
   <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
   <script src="https://cdn.tailwindcss.com" type="text/javascript"></script>
- </head>
- <body>
+</head>
+
+<body>
   <div class="container">
-   <div class="header">
-    <h1 id="main-title">SQL Learning Hub</h1>
-    <p id="subtitle">Pelajari Stored Procedure, Function, dan Trigger</p>
-   </div>
-   <div class="nav-tabs"><button class="tab-button active" onclick="switchTab('procedure')">📋 Stored Procedure</button> <button class="tab-button" onclick="switchTab('function')">⚙️ Function</button> <button class="tab-button" onclick="switchTab('trigger')">🔔 Trigger</button> <button class="tab-button" onclick="switchTab('practice')">💪 Latihan</button>
-   </div>
-   <div class="content-area"><!-- Stored Procedure Tab -->
-    <div id="procedure" class="tab-content active">
-     <h2 class="section-title" id="procedure-title">Stored Procedure</h2>
-     <div class="material-section">
-      <h3>Apa itu Stored Procedure?</h3>
-      <p>Stored Procedure adalah sekumpulan perintah SQL yang disimpan di database dan dapat dipanggil berulang kali. Procedure dapat menerima parameter input dan menghasilkan output.</p>
-      <h3>Keuntungan Menggunakan Stored Procedure:</h3>
-      <ul>
-       <li>Meningkatkan performa karena query sudah dikompilasi</li>
-       <li>Mengurangi traffic jaringan</li>
-       <li>Meningkatkan keamanan dengan enkapsulasi logika</li>
-       <li>Memudahkan maintenance kode</li>
-       <li>Dapat digunakan kembali (reusable)</li>
-      </ul>
-      <h3>Sintaks Dasar:</h3>
-      <div class="code-block"><span class="keyword">CREATE PROCEDURE</span> nama_procedure (parameter)<br><span class="keyword">BEGIN</span><br>
-        &nbsp;&nbsp;<span class="comment">-- SQL statements</span><br><span class="keyword">END</span>;
-      </div>
-      <div class="example-box">
-       <h4>Contoh 1: Procedure Sederhana Tanpa Parameter</h4>
-       <div class="code-block"><span class="keyword">DELIMITER</span> //<br><span class="keyword">CREATE PROCEDURE</span> GetAllEmployees()<br><span class="keyword">BEGIN</span><br>
-         &nbsp;&nbsp;<span class="keyword">SELECT</span> * <span class="keyword">FROM</span> employees;<br><span class="keyword">END</span> //<br><span class="keyword">DELIMITER</span> ;<br><br><span class="comment">-- Cara memanggil:</span><br><span class="keyword">CALL</span> GetAllEmployees();
-       </div>
-      </div>
-      <div class="example-box">
-       <h4>Contoh 2: Procedure dengan Parameter IN</h4>
-       <div class="code-block"><span class="keyword">DELIMITER</span> //<br><span class="keyword">CREATE PROCEDURE</span> GetEmployeeByID(<span class="keyword">IN</span> emp_id <span class="keyword">INT</span>)<br><span class="keyword">BEGIN</span><br>
-         &nbsp;&nbsp;<span class="keyword">SELECT</span> * <span class="keyword">FROM</span> employees<br>
-         &nbsp;&nbsp;<span class="keyword">WHERE</span> employee_id = emp_id;<br><span class="keyword">END</span> //<br><span class="keyword">DELIMITER</span> ;<br><br><span class="comment">-- Cara memanggil:</span><br><span class="keyword">CALL</span> GetEmployeeByID(101);
-       </div>
-      </div>
-      <div class="example-box">
-       <h4>Contoh 3: Procedure dengan Parameter OUT</h4>
-       <div class="code-block"><span class="keyword">DELIMITER</span> //<br><span class="keyword">CREATE PROCEDURE</span> CountEmployees(<span class="keyword">OUT</span> total <span class="keyword">INT</span>)<br><span class="keyword">BEGIN</span><br>
-         &nbsp;&nbsp;<span class="keyword">SELECT COUNT</span>(*) <span class="keyword">INTO</span> total<br>
-         &nbsp;&nbsp;<span class="keyword">FROM</span> employees;<br><span class="keyword">END</span> //<br><span class="keyword">DELIMITER</span> ;<br><br><span class="comment">-- Cara memanggil:</span><br><span class="keyword">CALL</span> CountEmployees(@jumlah);<br><span class="keyword">SELECT</span> @jumlah;
-       </div>
-      </div>
-      <div class="example-box">
-       <h4>Contoh 4: Procedure dengan Parameter INOUT</h4>
-       <div class="code-block"><span class="keyword">DELIMITER</span> //<br><span class="keyword">CREATE PROCEDURE</span> IncreaseSalary(<span class="keyword">INOUT</span> salary <span class="keyword">DECIMAL</span>(10,2))<br><span class="keyword">BEGIN</span><br>
-         &nbsp;&nbsp;<span class="keyword">SET</span> salary = salary * 0.1; <span class="comment">-- Naik 10%</span><br><span class="keyword">END</span> //<br><span class="keyword">DELIMITER</span> ;<br><br><span class="comment">-- Cara memanggil:</span><br><span class="keyword">SET</span> @gaji = 5000000;<br><span class="keyword">CALL</span> IncreaseSalary(@gaji);<br><span class="keyword">SELECT</span> @gaji;
-       </div>
-      </div>
-     </div>
-    </div><!-- Function Tab -->
-    <div id="function" class="tab-content">
-     <h2 class="section-title" id="function-title">Function</h2>
-     <div class="material-section">
-      <h3>Apa itu Function?</h3>
-      <p>Function adalah blok kode yang menerima parameter, melakukan operasi, dan mengembalikan satu nilai. Function dapat digunakan dalam query SQL seperti fungsi built-in lainnya.</p>
-      <h3>Perbedaan Function dan Stored Procedure:</h3>
-      <ul>
-       <li>Function HARUS mengembalikan nilai, Procedure tidak wajib</li>
-       <li>Function dapat digunakan dalam SELECT statement</li>
-       <li>Function tidak dapat mengubah data (INSERT, UPDATE, DELETE)</li>
-       <li>Procedure dapat memiliki parameter OUT, Function tidak</li>
-       <li>Function dipanggil dalam expression, Procedure dengan CALL</li>
-      </ul>
-      <h3>Sintaks Dasar:</h3>
-      <div class="code-block"><span class="keyword">CREATE FUNCTION</span> nama_function (parameter)<br><span class="keyword">RETURNS</span> tipe_data<br><span class="keyword">DETERMINISTIC</span><br><span class="keyword">BEGIN</span><br>
-        &nbsp;&nbsp;<span class="comment">-- SQL statements</span><br>
-        &nbsp;&nbsp;<span class="keyword">RETURN</span> nilai;<br><span class="keyword">END</span>;
-      </div>
-      <div class="example-box">
-       <h4>Contoh 1: Function Sederhana</h4>
-       <div class="code-block"><span class="keyword">DELIMITER</span> //<br><span class="keyword">CREATE FUNCTION</span> CalculateBonus(salary <span class="keyword">DECIMAL</span>(10,2))<br><span class="keyword">RETURNS DECIMAL</span>(10,2)<br><span class="keyword">DETERMINISTIC</span><br><span class="keyword">BEGIN</span><br>
-         &nbsp;&nbsp;<span class="keyword">DECLARE</span> bonus <span class="keyword">DECIMAL</span>(10,2);<br>
-         &nbsp;&nbsp;<span class="keyword">SET</span> bonus = salary * 0.15; <span class="comment">-- Bonus 15%</span><br>
-         &nbsp;&nbsp;<span class="keyword">RETURN</span> bonus;<br><span class="keyword">END</span> //<br><span class="keyword">DELIMITER</span> ;<br><br><span class="comment">-- Cara menggunakan:</span><br><span class="keyword">SELECT</span> employee_name, salary,<br>
-         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CalculateBonus(salary) <span class="keyword">AS</span> bonus<br><span class="keyword">FROM</span> employees;
-       </div>
-      </div>
-      <div class="example-box">
-       <h4>Contoh 2: Function dengan Kondisi</h4>
-       <div class="code-block"><span class="keyword">DELIMITER</span> //<br><span class="keyword">CREATE FUNCTION</span> GetEmployeeGrade(salary <span class="keyword">DECIMAL</span>(10,2))<br><span class="keyword">RETURNS VARCHAR</span>(10)<br><span class="keyword">DETERMINISTIC</span><br><span class="keyword">BEGIN</span><br>
-         &nbsp;&nbsp;<span class="keyword">DECLARE</span> grade <span class="keyword">VARCHAR</span>(10);<br>
-         &nbsp;&nbsp;<span class="keyword">IF</span> salary &gt;= 10000000 <span class="keyword">THEN</span><br>
-         &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">SET</span> grade = <span class="string">'A'</span>;<br>
-         &nbsp;&nbsp;<span class="keyword">ELSEIF</span> salary &gt;= 7000000 <span class="keyword">THEN</span><br>
-         &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">SET</span> grade = <span class="string">'B'</span>;<br>
-         &nbsp;&nbsp;<span class="keyword">ELSEIF</span> salary &gt;= 5000000 <span class="keyword">THEN</span><br>
-         &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">SET</span> grade = <span class="string">'C'</span>;<br>
-         &nbsp;&nbsp;<span class="keyword">ELSE</span><br>
-         &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">SET</span> grade = <span class="string">'D'</span>;<br>
-         &nbsp;&nbsp;<span class="keyword">END IF</span>;<br>
-         &nbsp;&nbsp;<span class="keyword">RETURN</span> grade;<br><span class="keyword">END</span> //<br><span class="keyword">DELIMITER</span> ;<br><br><span class="comment">-- Cara menggunakan:</span><br><span class="keyword">SELECT</span> employee_name, salary,<br>
-         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GetEmployeeGrade(salary) <span class="keyword">AS</span> grade<br><span class="keyword">FROM</span> employees;
-       </div>
-      </div>
-      <div class="example-box">
-       <h4>Contoh 3: Function dengan Query</h4>
-       <div class="code-block"><span class="keyword">DELIMITER</span> //<br><span class="keyword">CREATE FUNCTION</span> GetDepartmentName(dept_id <span class="keyword">INT</span>)<br><span class="keyword">RETURNS VARCHAR</span>(100)<br><span class="keyword">DETERMINISTIC</span><br><span class="keyword">BEGIN</span><br>
-         &nbsp;&nbsp;<span class="keyword">DECLARE</span> dept_name <span class="keyword">VARCHAR</span>(100);<br>
-         &nbsp;&nbsp;<span class="keyword">SELECT</span> department_name <span class="keyword">INTO</span> dept_name<br>
-         &nbsp;&nbsp;<span class="keyword">FROM</span> departments<br>
-         &nbsp;&nbsp;<span class="keyword">WHERE</span> department_id = dept_id;<br>
-         &nbsp;&nbsp;<span class="keyword">RETURN</span> dept_name;<br><span class="keyword">END</span> //<br><span class="keyword">DELIMITER</span> ;<br><br><span class="comment">-- Cara menggunakan:</span><br><span class="keyword">SELECT</span> employee_name,<br>
-         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GetDepartmentName(department_id) <span class="keyword">AS</span> department<br><span class="keyword">FROM</span> employees;
-       </div>
-      </div>
-     </div>
-    </div><!-- Trigger Tab -->
-    <div id="trigger" class="tab-content">
-     <h2 class="section-title" id="trigger-title">Trigger</h2>
-     <div class="material-section">
-      <h3>Apa itu Trigger?</h3>
-      <p>Trigger adalah prosedur yang dijalankan secara otomatis ketika terjadi event tertentu pada tabel (INSERT, UPDATE, DELETE). Trigger berguna untuk menjaga integritas data dan melakukan audit.</p>
-      <h3>Jenis-jenis Trigger:</h3>
-      <ul>
-       <li><strong>BEFORE INSERT:</strong> Dijalankan sebelum data dimasukkan</li>
-       <li><strong>AFTER INSERT:</strong> Dijalankan setelah data dimasukkan</li>
-       <li><strong>BEFORE UPDATE:</strong> Dijalankan sebelum data diupdate</li>
-       <li><strong>AFTER UPDATE:</strong> Dijalankan setelah data diupdate</li>
-       <li><strong>BEFORE DELETE:</strong> Dijalankan sebelum data dihapus</li>
-       <li><strong>AFTER DELETE:</strong> Dijalankan setelah data dihapus</li>
-      </ul>
-      <h3>Sintaks Dasar:</h3>
-      <div class="code-block"><span class="keyword">CREATE TRIGGER</span> nama_trigger<br><span class="keyword">BEFORE/AFTER INSERT/UPDATE/DELETE</span><br><span class="keyword">ON</span> nama_tabel<br><span class="keyword">FOR EACH ROW</span><br><span class="keyword">BEGIN</span><br>
-        &nbsp;&nbsp;<span class="comment">-- SQL statements</span><br><span class="keyword">END</span>;
-      </div>
-      <div class="example-box">
-       <h4>Contoh 1: BEFORE INSERT Trigger</h4>
-       <div class="code-block"><span class="keyword">DELIMITER</span> //<br><span class="keyword">CREATE TRIGGER</span> before_employee_insert<br><span class="keyword">BEFORE INSERT ON</span> employees<br><span class="keyword">FOR EACH ROW</span><br><span class="keyword">BEGIN</span><br>
-         &nbsp;&nbsp;<span class="comment">-- Set tanggal otomatis</span><br>
-         &nbsp;&nbsp;<span class="keyword">SET NEW</span>.created_date = <span class="keyword">NOW</span>();<br>
-         &nbsp;&nbsp;<span class="comment">-- Validasi gaji minimum</span><br>
-         &nbsp;&nbsp;<span class="keyword">IF NEW</span>.salary &lt; 3000000 <span class="keyword">THEN</span><br>
-         &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">SET NEW</span>.salary = 3000000;<br>
-         &nbsp;&nbsp;<span class="keyword">END IF</span>;<br><span class="keyword">END</span> //<br><span class="keyword">DELIMITER</span> ;
-       </div>
-       <p style="margin-top: 15px; font-weight: 600; color: #667eea;">📝 Penggunaan:</p>
-       <div class="code-block"><span class="comment">-- Coba insert dengan gaji di bawah minimum</span><br><span class="keyword">INSERT INTO</span> employees<br>
-         (employee_name, email, department_id, salary, hire_date)<br><span class="keyword">VALUES</span><br>
-         (<span class="string">'Budi Santoso'</span>, <span class="string">'budi@email.com'</span>, 1, 2500000, <span class="string">'2024-01-15'</span>);<br><br><span class="comment">-- Cek hasilnya</span><br><span class="keyword">SELECT</span> employee_name, salary, created_date<br><span class="keyword">FROM</span> employees<br><span class="keyword">WHERE</span> employee_name = <span class="string">'Budi Santoso'</span>;
-       </div>
-       <p style="margin-top: 15px; font-weight: 600; color: #28a745;">✅ Hasil:</p>
-       <div class="code-block">
-        +---------------+------------+---------------------+<br>
-         | employee_name | salary | created_date |<br>
-         +---------------+------------+---------------------+<br>
-         | Budi Santoso | 3000000.00 | 2024-01-15 10:30:45 |<br>
-         +---------------+------------+---------------------+<br><span class="comment">-- Gaji otomatis dinaikkan ke 3 juta!</span><br><span class="comment">-- created_date otomatis terisi!</span>
-       </div>
-      </div>
-      <div class="example-box">
-       <h4>Contoh 2: AFTER INSERT Trigger untuk Audit</h4>
-       <div class="code-block"><span class="keyword">DELIMITER</span> //<br><span class="keyword">CREATE TRIGGER</span> after_employee_insert<br><span class="keyword">AFTER INSERT ON</span> employees<br><span class="keyword">FOR EACH ROW</span><br><span class="keyword">BEGIN</span><br>
-         &nbsp;&nbsp;<span class="comment">-- Catat ke tabel audit</span><br>
-         &nbsp;&nbsp;<span class="keyword">INSERT INTO</span> employee_audit<br>
-         &nbsp;&nbsp;(employee_id, action, action_date)<br>
-         &nbsp;&nbsp;<span class="keyword">VALUES</span><br>
-         &nbsp;&nbsp;(<span class="keyword">NEW</span>.employee_id, <span class="string">'INSERT'</span>, <span class="keyword">NOW</span>());<br><span class="keyword">END</span> //<br><span class="keyword">DELIMITER</span> ;
-       </div>
-       <p style="margin-top: 15px; font-weight: 600; color: #667eea;">📝 Penggunaan:</p>
-       <div class="code-block"><span class="comment">-- Insert karyawan baru</span><br><span class="keyword">INSERT INTO</span> employees<br>
-         (employee_name, email, department_id, salary, hire_date)<br><span class="keyword">VALUES</span><br>
-         (<span class="string">'Siti Aminah'</span>, <span class="string">'siti@email.com'</span>, 2, 5500000, <span class="string">'2024-01-20'</span>);<br><br><span class="comment">-- Cek tabel audit</span><br><span class="keyword">SELECT</span> * <span class="keyword">FROM</span> employee_audit<br><span class="keyword">ORDER BY</span> action_date <span class="keyword">DESC</span> <span class="keyword">LIMIT</span> 1;
-       </div>
-       <p style="margin-top: 15px; font-weight: 600; color: #28a745;">✅ Hasil:</p>
-       <div class="code-block">
-        +----------+-------------+--------+---------------------+<br>
-         | audit_id | employee_id | action | action_date |<br>
-         +----------+-------------+--------+---------------------+<br>
-         | 15 | 105 | INSERT | 2024-01-20 14:22:10 |<br>
-         +----------+-------------+--------+---------------------+<br><span class="comment">-- Audit otomatis tercatat setelah insert!</span>
-       </div>
-      </div>
-      <div class="example-box">
-       <h4>Contoh 3: BEFORE UPDATE Trigger</h4>
-       <div class="code-block"><span class="keyword">DELIMITER</span> //<br><span class="keyword">CREATE TRIGGER</span> before_employee_update<br><span class="keyword">BEFORE UPDATE ON</span> employees<br><span class="keyword">FOR EACH ROW</span><br><span class="keyword">BEGIN</span><br>
-         &nbsp;&nbsp;<span class="comment">-- Simpan nilai lama ke history</span><br>
-         &nbsp;&nbsp;<span class="keyword">IF OLD</span>.salary != <span class="keyword">NEW</span>.salary <span class="keyword">THEN</span><br>
-         &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">INSERT INTO</span> salary_history<br>
-         &nbsp;&nbsp;&nbsp;&nbsp;(employee_id, old_salary, new_salary, change_date)<br>
-         &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">VALUES</span><br>
-         &nbsp;&nbsp;&nbsp;&nbsp;(<span class="keyword">OLD</span>.employee_id, <span class="keyword">OLD</span>.salary, <span class="keyword">NEW</span>.salary, <span class="keyword">NOW</span>());<br>
-         &nbsp;&nbsp;<span class="keyword">END IF</span>;<br>
-         &nbsp;&nbsp;<span class="comment">-- Update modified date</span><br>
-         &nbsp;&nbsp;<span class="keyword">SET NEW</span>.modified_date = <span class="keyword">NOW</span>();<br><span class="keyword">END</span> //<br><span class="keyword">DELIMITER</span> ;
-       </div>
-       <p style="margin-top: 15px; font-weight: 600; color: #667eea;">📝 Penggunaan:</p>
-       <div class="code-block"><span class="comment">-- Update gaji karyawan</span><br><span class="keyword">UPDATE</span> employees<br><span class="keyword">SET</span> salary = 6500000<br><span class="keyword">WHERE</span> employee_id = 105;<br><br><span class="comment">-- Cek history perubahan gaji</span><br><span class="keyword">SELECT</span> * <span class="keyword">FROM</span> salary_history<br><span class="keyword">WHERE</span> employee_id = 105<br><span class="keyword">ORDER BY</span> change_date <span class="keyword">DESC</span>;
-       </div>
-       <p style="margin-top: 15px; font-weight: 600; color: #28a745;">✅ Hasil:</p>
-       <div class="code-block">
-        +------------+-------------+------------+------------+---------------------+<br>
-         | history_id | employee_id | old_salary | new_salary | change_date |<br>
-         +------------+-------------+------------+------------+---------------------+<br>
-         | 8 | 105 | 5500000.00 | 6500000.00 | 2024-01-21 09:15:30 |<br>
-         +------------+-------------+------------+------------+---------------------+<br><span class="comment">-- History perubahan gaji tercatat!</span><br><span class="comment">-- modified_date juga otomatis terupdate!</span>
-       </div>
-      </div>
-      <div class="example-box">
-       <h4>Contoh 4: AFTER DELETE Trigger</h4>
-       <div class="code-block"><span class="keyword">DELIMITER</span> //<br><span class="keyword">CREATE TRIGGER</span> after_employee_delete<br><span class="keyword">AFTER DELETE ON</span> employees<br><span class="keyword">FOR EACH ROW</span><br><span class="keyword">BEGIN</span><br>
-         &nbsp;&nbsp;<span class="comment">-- Backup data yang dihapus</span><br>
-         &nbsp;&nbsp;<span class="keyword">INSERT INTO</span> deleted_employees<br>
-         &nbsp;&nbsp;(employee_id, employee_name, salary, deleted_date)<br>
-         &nbsp;&nbsp;<span class="keyword">VALUES</span><br>
-         &nbsp;&nbsp;(<span class="keyword">OLD</span>.employee_id, <span class="keyword">OLD</span>.employee_name,<br>
-         &nbsp;&nbsp;&nbsp;<span class="keyword">OLD</span>.salary, <span class="keyword">NOW</span>());<br><span class="keyword">END</span> //<br><span class="keyword">DELIMITER</span> ;
-       </div>
-       <p style="margin-top: 15px; font-weight: 600; color: #667eea;">📝 Penggunaan:</p>
-       <div class="code-block"><span class="comment">-- Hapus karyawan</span><br><span class="keyword">DELETE FROM</span> employees<br><span class="keyword">WHERE</span> employee_id = 103;<br><br><span class="comment">-- Cek backup data yang dihapus</span><br><span class="keyword">SELECT</span> * <span class="keyword">FROM</span> deleted_employees<br><span class="keyword">ORDER BY</span> deleted_date <span class="keyword">DESC</span> <span class="keyword">LIMIT</span> 1;
-       </div>
-       <p style="margin-top: 15px; font-weight: 600; color: #28a745;">✅ Hasil:</p>
-       <div class="code-block">
-        +-------------+----------------+------------+---------------------+<br>
-         | employee_id | employee_name | salary | deleted_date |<br>
-         +-------------+----------------+------------+---------------------+<br>
-         | 103 | Ahmad Wijaya | 7200000.00 | 2024-01-22 11:45:20 |<br>
-         +-------------+----------------+------------+---------------------+<br><span class="comment">-- Data yang dihapus otomatis dibackup!</span><br><span class="comment">-- Bisa di-restore jika diperlukan!</span>
-       </div>
-      </div>
-     </div>
-    </div><!-- Practice Tab -->
-    <div id="practice" class="tab-content">
-     <h2 class="section-title" id="practice-title">Latihan SQL</h2>
-     <div class="schema-box">
-      <h4>📊 Skema Database untuk Latihan</h4>
-      <p>Gunakan skema database berikut untuk mengerjakan latihan:</p>
-      <div class="table-schema">
-       <h5>Tabel: employees</h5>
-       <div class="code-block"><span class="keyword">CREATE TABLE</span> employees (<br>
-         &nbsp;&nbsp;employee_id <span class="keyword">INT PRIMARY KEY AUTO_INCREMENT</span>,<br>
-         &nbsp;&nbsp;employee_name <span class="keyword">VARCHAR</span>(100) <span class="keyword">NOT NULL</span>,<br>
-         &nbsp;&nbsp;email <span class="keyword">VARCHAR</span>(100) <span class="keyword">UNIQUE</span>,<br>
-         &nbsp;&nbsp;department_id <span class="keyword">INT</span>,<br>
-         &nbsp;&nbsp;salary <span class="keyword">DECIMAL</span>(10,2),<br>
-         &nbsp;&nbsp;hire_date <span class="keyword">DATE</span>,<br>
-         &nbsp;&nbsp;created_date <span class="keyword">DATETIME</span>,<br>
-         &nbsp;&nbsp;modified_date <span class="keyword">DATETIME</span><br>
-         );
-       </div>
-      </div>
-      <div class="table-schema">
-       <h5>Tabel: departments</h5>
-       <div class="code-block"><span class="keyword">CREATE TABLE</span> departments (<br>
-         &nbsp;&nbsp;department_id <span class="keyword">INT PRIMARY KEY AUTO_INCREMENT</span>,<br>
-         &nbsp;&nbsp;department_name <span class="keyword">VARCHAR</span>(100) <span class="keyword">NOT NULL</span>,<br>
-         &nbsp;&nbsp;location <span class="keyword">VARCHAR</span>(100)<br>
-         );
-       </div>
-      </div>
-      <div class="table-schema">
-       <h5>Tabel: employee_audit</h5>
-       <div class="code-block"><span class="keyword">CREATE TABLE</span> employee_audit (<br>
-         &nbsp;&nbsp;audit_id <span class="keyword">INT PRIMARY KEY AUTO_INCREMENT</span>,<br>
-         &nbsp;&nbsp;employee_id <span class="keyword">INT</span>,<br>
-         &nbsp;&nbsp;action <span class="keyword">VARCHAR</span>(50),<br>
-         &nbsp;&nbsp;action_date <span class="keyword">DATETIME</span><br>
-         );
-       </div>
-      </div>
-      <div class="table-schema">
-       <h5>Tabel: salary_history</h5>
-       <div class="code-block"><span class="keyword">CREATE TABLE</span> salary_history (<br>
-         &nbsp;&nbsp;history_id <span class="keyword">INT PRIMARY KEY AUTO_INCREMENT</span>,<br>
-         &nbsp;&nbsp;employee_id <span class="keyword">INT</span>,<br>
-         &nbsp;&nbsp;old_salary <span class="keyword">DECIMAL</span>(10,2),<br>
-         &nbsp;&nbsp;new_salary <span class="keyword">DECIMAL</span>(10,2),<br>
-         &nbsp;&nbsp;change_date <span class="keyword">DATETIME</span><br>
-         );
-       </div>
-      </div>
-     </div>
-     <div class="practice-section">
-      <h3>Latihan Stored Procedure</h3>
-      <div class="exercise-card"><span class="difficulty-badge difficulty-easy">Mudah</span>
-       <h4>Latihan 1: Procedure Dasar</h4>
-       <p><strong>Soal:</strong> Buatlah stored procedure bernama <code>GetEmployeesByDepartment</code> yang menerima parameter <code>dept_id</code> dan menampilkan semua karyawan dari departemen tersebut.</p><button class="hint-button" onclick="toggleHint('hint1')">💡 Lihat Petunjuk</button>
-       <div id="hint1" class="hint-content">
-        <p><strong>Petunjuk:</strong></p>
-        <ul>
-         <li>Gunakan parameter IN untuk menerima department_id</li>
-         <li>SELECT data dari tabel employees dengan WHERE clause</li>
-         <li>Jangan lupa gunakan DELIMITER</li>
-        </ul>
-       </div>
-      </div>
-      <div class="exercise-card"><span class="difficulty-badge difficulty-medium">Sedang</span>
-       <h4>Latihan 2: Procedure dengan OUT Parameter</h4>
-       <p><strong>Soal:</strong> Buatlah stored procedure <code>GetAverageSalaryByDept</code> yang menerima <code>dept_id</code> sebagai input dan mengembalikan rata-rata gaji departemen tersebut melalui parameter OUT.</p><button class="hint-button" onclick="toggleHint('hint2')">💡 Lihat Petunjuk</button>
-       <div id="hint2" class="hint-content">
-        <p><strong>Petunjuk:</strong></p>
-        <ul>
-         <li>Gunakan parameter IN untuk dept_id dan OUT untuk avg_salary</li>
-         <li>Gunakan fungsi AVG() dan SELECT INTO</li>
-         <li>Panggil dengan CALL dan gunakan variabel @</li>
-        </ul>
-       </div>
-      </div>
-      <div class="exercise-card"><span class="difficulty-badge difficulty-hard">Sulit</span>
-       <h4>Latihan 3: Procedure dengan Logika Kompleks</h4>
-       <p><strong>Soal:</strong> Buatlah stored procedure <code>UpdateEmployeeSalary</code> yang menerima <code>emp_id</code> dan <code>percentage</code>. Procedure ini harus menaikkan gaji karyawan sesuai persentase, tetapi tidak boleh melebihi 20% dari gaji saat ini.</p><button class="hint-button" onclick="toggleHint('hint3')">💡 Lihat Petunjuk</button>
-       <div id="hint3" class="hint-content">
-        <p><strong>Petunjuk:</strong></p>
-        <ul>
-         <li>Gunakan DECLARE untuk variabel lokal</li>
-         <li>SELECT current salary INTO variabel</li>
-         <li>Gunakan IF untuk validasi persentase maksimal 20%</li>
-         <li>UPDATE salary dengan nilai baru</li>
-        </ul>
-       </div>
-      </div>
-     </div>
-     <div class="practice-section">
-      <h3>Latihan Function</h3>
-      <div class="exercise-card"><span class="difficulty-badge difficulty-easy">Mudah</span>
-       <h4>Latihan 4: Function Sederhana</h4>
-       <p><strong>Soal:</strong> Buatlah function <code>CalculateYearsOfService</code> yang menerima <code>hire_date</code> dan mengembalikan jumlah tahun bekerja karyawan tersebut.</p><button class="hint-button" onclick="toggleHint('hint4')">💡 Lihat Petunjuk</button>
-       <div id="hint4" class="hint-content">
-        <p><strong>Petunjuk:</strong></p>
-        <ul>
-         <li>Gunakan fungsi TIMESTAMPDIFF() atau YEAR()</li>
-         <li>Return type adalah INT</li>
-         <li>Hitung selisih antara NOW() dan hire_date</li>
-        </ul>
-       </div>
-      </div>
-      <div class="exercise-card"><span class="difficulty-badge difficulty-medium">Sedang</span>
-       <h4>Latihan 5: Function dengan Kondisi</h4>
-       <p><strong>Soal:</strong> Buatlah function <code>GetEmployeeStatus</code> yang menerima <code>salary</code> dan mengembalikan status: 'Senior' jika gaji &gt;= 8 juta, 'Junior' jika gaji &gt;= 5 juta, dan 'Trainee' jika di bawah 5 juta.</p><button class="hint-button" onclick="toggleHint('hint5')">💡 Lihat Petunjuk</button>
-       <div id="hint5" class="hint-content">
-        <p><strong>Petunjuk:</strong></p>
-        <ul>
-         <li>Gunakan IF-ELSEIF-ELSE statement</li>
-         <li>DECLARE variabel untuk menyimpan status</li>
-         <li>Return type adalah VARCHAR</li>
-        </ul>
-       </div>
-      </div>
-      <div class="exercise-card"><span class="difficulty-badge difficulty-hard">Sulit</span>
-       <h4>Latihan 6: Function dengan Query</h4>
-       <p><strong>Soal:</strong> Buatlah function <code>GetTotalEmployeesInDept</code> yang menerima <code>dept_id</code> dan mengembalikan jumlah total karyawan di departemen tersebut yang memiliki gaji di atas 6 juta.</p><button class="hint-button" onclick="toggleHint('hint6')">💡 Lihat Petunjuk</button>
-       <div id="hint6" class="hint-content">
-        <p><strong>Petunjuk:</strong></p>
-        <ul>
-         <li>Gunakan SELECT COUNT() dengan WHERE clause</li>
-         <li>SELECT INTO untuk menyimpan hasil ke variabel</li>
-         <li>Filter berdasarkan department_id DAN salary</li>
-        </ul>
-       </div>
-      </div>
-     </div>
-     <div class="practice-section">
-      <h3>Latihan Trigger</h3>
-      <div class="exercise-card"><span class="difficulty-badge difficulty-easy">Mudah</span>
-       <h4>Latihan 7: BEFORE INSERT Trigger</h4>
-       <p><strong>Soal:</strong> Buatlah trigger yang secara otomatis mengisi kolom <code>created_date</code> dengan tanggal dan waktu saat ini setiap kali ada data baru dimasukkan ke tabel employees.</p><button class="hint-button" onclick="toggleHint('hint7')">💡 Lihat Petunjuk</button>
-       <div id="hint7" class="hint-content">
-        <p><strong>Petunjuk:</strong></p>
-        <ul>
-         <li>Gunakan BEFORE INSERT trigger</li>
-         <li>SET NEW.created_date = NOW()</li>
-         <li>Tidak perlu kondisi IF</li>
-        </ul>
-       </div>
-      </div>
-      <div class="exercise-card"><span class="difficulty-badge difficulty-medium">Sedang</span>
-       <h4>Latihan 8: AFTER INSERT Trigger untuk Audit</h4>
-       <p><strong>Soal:</strong> Buatlah trigger yang mencatat setiap penambahan karyawan baru ke tabel <code>employee_audit</code> dengan action 'NEW_EMPLOYEE'.</p><button class="hint-button" onclick="toggleHint('hint8')">💡 Lihat Petunjuk</button>
-       <div id="hint8" class="hint-content">
-        <p><strong>Petunjuk:</strong></p>
-        <ul>
-         <li>Gunakan AFTER INSERT trigger</li>
-         <li>INSERT INTO employee_audit</li>
-         <li>Gunakan NEW.employee_id untuk mendapatkan ID karyawan baru</li>
-        </ul>
-       </div>
-      </div>
-      <div class="exercise-card"><span class="difficulty-badge difficulty-hard">Sulit</span>
-       <h4>Latihan 9: BEFORE UPDATE Trigger dengan Validasi</h4>
-       <p><strong>Soal:</strong> Buatlah trigger yang mencegah penurunan gaji karyawan. Jika gaji baru lebih kecil dari gaji lama, set gaji baru sama dengan gaji lama. Juga catat perubahan gaji ke tabel <code>salary_history</code> jika ada kenaikan.</p><button class="hint-button" onclick="toggleHint('hint9')">💡 Lihat Petunjuk</button>
-       <div id="hint9" class="hint-content">
-        <p><strong>Petunjuk:</strong></p>
-        <ul>
-         <li>Gunakan BEFORE UPDATE trigger</li>
-         <li>Bandingkan OLD.salary dengan NEW.salary</li>
-         <li>Gunakan IF untuk validasi dan INSERT ke history</li>
-         <li>SET NEW.salary jika perlu mencegah penurunan</li>
-        </ul>
-       </div>
-      </div>
-      <div class="exercise-card"><span class="difficulty-badge difficulty-hard">Sulit</span>
-       <h4>Latihan 10: Kombinasi Trigger</h4>
-       <p><strong>Soal:</strong> Buatlah dua trigger: satu BEFORE DELETE yang memvalidasi bahwa karyawan tidak bisa dihapus jika gajinya di atas 10 juta (gunakan SIGNAL untuk error), dan satu AFTER DELETE yang membackup data ke tabel deleted_employees.</p><button class="hint-button" onclick="toggleHint('hint10')">💡 Lihat Petunjuk</button>
-       <div id="hint10" class="hint-content">
-        <p><strong>Petunjuk:</strong></p>
-        <ul>
-         <li>Trigger pertama: BEFORE DELETE dengan IF dan SIGNAL</li>
-         <li>SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'pesan error'</li>
-         <li>Trigger kedua: AFTER DELETE dengan INSERT</li>
-         <li>Gunakan OLD untuk mengakses data yang dihapus</li>
-        </ul>
-       </div>
-      </div>
-     </div>
+    <div class="header">
+      <h1 id="main-title">SQL Learning Hub</h1>
+      <p id="subtitle">Panduan SQL: JOIN, Stored Procedure, Function, Trigger, dan Query DCL (Hak Akses User)</p>
     </div>
-   </div>
+    <div class="nav-tabs"><button class="tab-button active" onclick="switchTab('join')">🔗 SQL JOIN</button> <button
+        class="tab-button" onclick="switchTab('procedure')">📋 Stored
+        Procedure</button> <button class="tab-button" onclick="switchTab('function')">⚙️ Function</button> <button
+        class="tab-button" onclick="switchTab('trigger')">🔔 Trigger</button> <button class="tab-button"
+        onclick="switchTab('dcl')">🔐 DCL & Hak Akses</button> <button class="tab-button"
+        onclick="switchTab('practice')">💪 Latihan</button>
+    </div>
+    <div class="content-area"><!-- SQL JOIN Tab -->
+      <div id="join" class="tab-content active">
+        <h2 class="section-title" id="join-title">SQL JOIN</h2>
+        <div class="material-section">
+          <h3>Apa itu SQL JOIN?</h3>
+          <p>SQL JOIN adalah metode untuk menggabungkan baris dari dua tabel atau lebih berdasarkan kolom yang terkait
+            di antara mereka. Ini memungkinkan kita untuk mengambil data yang tersebar di beberapa tabel dalam satu
+            query.</p>
+
+          <div class="example-box">
+            <h4>📚 Studi Kasus: Data Karyawan dan Departemen</h4>
+            <p>Untuk memahami JOIN, mari kita gunakan dua tabel sederhana ini:</p>
+
+            <div style="display: flex; gap: 20px; flex-wrap: wrap; margin-top: 15px;">
+              <div style="flex: 1; min-width: 250px;">
+                <h5 style="margin: 0 0 10px 0; color: #333;">Tabel A: employees</h5>
+                <table border="1" style="width: 100%; border-collapse: collapse; font-size: 14px; background: white;">
+                  <tr style="background: #f0f0f0;">
+                    <th style="padding: 8px;">emp_id</th>
+                    <th style="padding: 8px;">name</th>
+                    <th style="padding: 8px;">dept_id</th>
+                  </tr>
+                  <tr>
+                    <td style="padding: 8px;">1</td>
+                    <td style="padding: 8px;">Andi</td>
+                    <td style="padding: 8px;">101</td>
+                  </tr>
+                  <tr>
+                    <td style="padding: 8px;">2</td>
+                    <td style="padding: 8px;">Budi</td>
+                    <td style="padding: 8px;">102</td>
+                  </tr>
+                  <tr>
+                    <td style="padding: 8px;">3</td>
+                    <td style="padding: 8px;">Citra</td>
+                    <td style="padding: 8px; color: #999;">NULL</td>
+                  </tr>
+                </table>
+              </div>
+              <div style="flex: 1; min-width: 250px;">
+                <h5 style="margin: 0 0 10px 0; color: #333;">Tabel B: departments</h5>
+                <table border="1" style="width: 100%; border-collapse: collapse; font-size: 14px; background: white;">
+                  <tr style="background: #f0f0f0;">
+                    <th style="padding: 8px;">dept_id</th>
+                    <th style="padding: 8px;">dept_name</th>
+                  </tr>
+                  <tr>
+                    <td style="padding: 8px;">101</td>
+                    <td style="padding: 8px;">IT</td>
+                  </tr>
+                  <tr>
+                    <td style="padding: 8px;">102</td>
+                    <td style="padding: 8px;">HR</td>
+                  </tr>
+                  <tr>
+                    <td style="padding: 8px;">103</td>
+                    <td style="padding: 8px;">Finance</td>
+                  </tr>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <h3>Jenis-jenis JOIN Utama:</h3>
+
+          <div class="example-box">
+            <h4>1. INNER JOIN</h4>
+            <p>Hanya mengembalikan baris yang memiliki kecocokan di <strong>KEDUA</strong> tabel.</p>
+            <div class="code-block"><span class="keyword">SELECT</span> e.name, d.dept_name<br><span
+                class="keyword">FROM</span> employees e<br><span class="keyword">INNER JOIN</span> departments d <span
+                class="keyword">ON</span> e.dept_id = d.dept_id;</div>
+            <p style="margin-top: 10px; font-weight: 600; color: #28a745;">✅ Hasil:</p>
+            <table border="1"
+              style="width: 100%; border-collapse: collapse; font-size: 14px; background: white; margin-top: 10px;">
+              <tr style="background: #e9ecef;">
+                <th style="padding: 8px; text-align: left;">name</th>
+                <th style="padding: 8px; text-align: left;">dept_name</th>
+              </tr>
+              <tr>
+                <td style="padding: 8px;">Andi</td>
+                <td style="padding: 8px;">IT</td>
+              </tr>
+              <tr>
+                <td style="padding: 8px;">Budi</td>
+                <td style="padding: 8px;">HR</td>
+              </tr>
+            </table>
+            <p style="font-size: 12px; color: #666; margin-top: 5px;">* Citra dan Finance tidak muncul karena tidak ada
+              kecocokan di kedua tabel.</p>
+          </div>
+
+          <div class="example-box">
+            <h4>2. LEFT JOIN</h4>
+            <p>Mengembalikan <strong>SEMUA</strong> baris dari tabel kiri (employees), dan baris yang cocok dari tabel
+              kanan. Jika tidak cocok, tabel kanan berisi NULL.</p>
+            <div class="code-block"><span class="keyword">SELECT</span> e.name, d.dept_name<br><span
+                class="keyword">FROM</span> employees e<br><span class="keyword">LEFT JOIN</span> departments d <span
+                class="keyword">ON</span> e.dept_id = d.dept_id;</div>
+            <p style="margin-top: 10px; font-weight: 600; color: #28a745;">✅ Hasil:</p>
+            <table border="1"
+              style="width: 100%; border-collapse: collapse; font-size: 14px; background: white; margin-top: 10px;">
+              <tr style="background: #e9ecef;">
+                <th style="padding: 8px; text-align: left;">name</th>
+                <th style="padding: 8px; text-align: left;">dept_name</th>
+              </tr>
+              <tr>
+                <td style="padding: 8px;">Andi</td>
+                <td style="padding: 8px;">IT</td>
+              </tr>
+              <tr>
+                <td style="padding: 8px;">Budi</td>
+                <td style="padding: 8px;">HR</td>
+              </tr>
+              <tr style="background: #fff3cd;">
+                <td style="padding: 8px;">Citra</td>
+                <td style="padding: 8px; color: #999;">NULL</td>
+              </tr>
+            </table>
+            <p style="font-size: 12px; color: #666; margin-top: 5px;">* Citra tetap muncul dengan dept_name NULL.</p>
+          </div>
+
+          <div class="example-box">
+            <h4>3. RIGHT JOIN</h4>
+            <p>Mengembalikan <strong>SEMUA</strong> baris dari tabel kanan (departments), dan baris yang cocok dari
+              tabel kiri. Jika tidak cocok, tabel kiri berisi NULL.</p>
+            <div class="code-block"><span class="keyword">SELECT</span> e.name, d.dept_name<br><span
+                class="keyword">FROM</span> employees e<br><span class="keyword">RIGHT JOIN</span> departments d <span
+                class="keyword">ON</span> e.dept_id = d.dept_id;</div>
+            <p style="margin-top: 10px; font-weight: 600; color: #28a745;">✅ Hasil:</p>
+            <table border="1"
+              style="width: 100%; border-collapse: collapse; font-size: 14px; background: white; margin-top: 10px;">
+              <tr style="background: #e9ecef;">
+                <th style="padding: 8px; text-align: left;">name</th>
+                <th style="padding: 8px; text-align: left;">dept_name</th>
+              </tr>
+              <tr>
+                <td style="padding: 8px;">Andi</td>
+                <td style="padding: 8px;">IT</td>
+              </tr>
+              <tr>
+                <td style="padding: 8px;">Budi</td>
+                <td style="padding: 8px;">HR</td>
+              </tr>
+              <tr style="background: #fff3cd;">
+                <td style="padding: 8px; color: #999;">NULL</td>
+                <td style="padding: 8px;">Finance</td>
+              </tr>
+            </table>
+            <p style="font-size: 12px; color: #666; margin-top: 5px;">* Finance tetap muncul dengan name NULL.</p>
+          </div>
+
+          <h3>Visualisasi Venn Diagram:</h3>
+          <div
+            style="display: flex; justify-content: space-around; flex-wrap: wrap; text-align: center; gap: 20px; margin-top: 20px;">
+            <div style="flex: 1; border: 1px solid #ddd; padding: 15px; border-radius: 10px; background: white;">
+              <h5>INNER JOIN</h5>
+              <div style="font-size: 24px;">∩</div>
+              <p style="font-size: 12px; color: #666;">Irisan tengah saja</p>
+            </div>
+            <div style="flex: 1; border: 1px solid #ddd; padding: 15px; border-radius: 10px; background: white;">
+              <h5>LEFT JOIN</h5>
+              <div style="font-size: 24px;">⊂</div>
+              <p style="font-size: 12px; color: #666;">Lingkaran Kiri Full</p>
+            </div>
+            <div style="flex: 1; border: 1px solid #ddd; padding: 15px; border-radius: 10px; background: white;">
+              <h5>RIGHT JOIN</h5>
+              <div style="font-size: 24px;">⊃</div>
+              <p style="font-size: 12px; color: #666;">Lingkaran Kanan Full</p>
+            </div>
+          </div>
+
+        </div>
+      </div><!-- Stored Procedure Tab -->
+      <div id="procedure" class="tab-content">
+        <h2 class="section-title" id="procedure-title">Stored Procedure</h2>
+        <div class="material-section">
+          <h3>Apa itu Stored Procedure?</h3>
+          <p>Stored Procedure adalah sekumpulan perintah SQL yang disimpan di database dan dapat dipanggil berulang
+            kali. Procedure dapat menerima parameter input dan menghasilkan output.</p>
+          <h3>Keuntungan Menggunakan Stored Procedure:</h3>
+          <ul>
+            <li>Meningkatkan performa karena query sudah dikompilasi</li>
+            <li>Mengurangi traffic jaringan</li>
+            <li>Meningkatkan keamanan dengan enkapsulasi logika</li>
+            <li>Memudahkan maintenance kode</li>
+            <li>Dapat digunakan kembali (reusable)</li>
+          </ul>
+          <h3>Sintaks Dasar:</h3>
+          <div class="code-block"><span class="keyword">CREATE PROCEDURE</span> nama_procedure (parameter)<br><span
+              class="keyword">BEGIN</span><br>
+            &nbsp;&nbsp;<span class="comment">-- SQL statements</span><br><span class="keyword">END</span>;
+          </div>
+          <div class="example-box">
+            <h4>Contoh 1: Procedure Sederhana Tanpa Parameter</h4>
+            <div class="code-block"><span class="keyword">DELIMITER</span> //<br><span class="keyword">CREATE
+                PROCEDURE</span> GetAllEmployees()<br><span class="keyword">BEGIN</span><br>
+              &nbsp;&nbsp;<span class="keyword">SELECT</span> * <span class="keyword">FROM</span> employees;<br><span
+                class="keyword">END</span> //<br><span class="keyword">DELIMITER</span> ;<br><br><span
+                class="comment">-- Cara memanggil:</span><br><span class="keyword">CALL</span> GetAllEmployees();
+            </div>
+          </div>
+          <div class="example-box">
+            <h4>Contoh 2: Procedure dengan Parameter IN</h4>
+            <div class="code-block"><span class="keyword">DELIMITER</span> //<br><span class="keyword">CREATE
+                PROCEDURE</span> GetEmployeeByID(<span class="keyword">IN</span> emp_id <span
+                class="keyword">INT</span>)<br><span class="keyword">BEGIN</span><br>
+              &nbsp;&nbsp;<span class="keyword">SELECT</span> * <span class="keyword">FROM</span> employees<br>
+              &nbsp;&nbsp;<span class="keyword">WHERE</span> employee_id = emp_id;<br><span class="keyword">END</span>
+              //<br><span class="keyword">DELIMITER</span> ;<br><br><span class="comment">-- Cara
+                memanggil:</span><br><span class="keyword">CALL</span> GetEmployeeByID(101);
+            </div>
+          </div>
+          <div class="example-box">
+            <h4>Contoh 3: Procedure dengan Parameter OUT</h4>
+            <div class="code-block"><span class="keyword">DELIMITER</span> //<br><span class="keyword">CREATE
+                PROCEDURE</span> CountEmployees(<span class="keyword">OUT</span> total <span
+                class="keyword">INT</span>)<br><span class="keyword">BEGIN</span><br>
+              &nbsp;&nbsp;<span class="keyword">SELECT COUNT</span>(*) <span class="keyword">INTO</span> total<br>
+              &nbsp;&nbsp;<span class="keyword">FROM</span> employees;<br><span class="keyword">END</span> //<br><span
+                class="keyword">DELIMITER</span> ;<br><br><span class="comment">-- Cara memanggil:</span><br><span
+                class="keyword">CALL</span> CountEmployees(@jumlah);<br><span class="keyword">SELECT</span> @jumlah;
+            </div>
+          </div>
+          <div class="example-box">
+            <h4>Contoh 4: Procedure dengan Parameter INOUT</h4>
+            <div class="code-block"><span class="keyword">DELIMITER</span> //<br><span class="keyword">CREATE
+                PROCEDURE</span> IncreaseSalary(<span class="keyword">INOUT</span> salary <span
+                class="keyword">DECIMAL</span>(10,2))<br><span class="keyword">BEGIN</span><br>
+              &nbsp;&nbsp;<span class="keyword">SET</span> salary = salary * 0.1; <span class="comment">-- Naik
+                10%</span><br><span class="keyword">END</span> //<br><span class="keyword">DELIMITER</span>
+              ;<br><br><span class="comment">-- Cara memanggil:</span><br><span class="keyword">SET</span> @gaji =
+              5000000;<br><span class="keyword">CALL</span> IncreaseSalary(@gaji);<br><span
+                class="keyword">SELECT</span> @gaji;
+            </div>
+          </div>
+        </div>
+      </div><!-- Function Tab -->
+      <div id="function" class="tab-content">
+        <h2 class="section-title" id="function-title">Function</h2>
+        <div class="material-section">
+          <h3>Apa itu Function?</h3>
+          <p>Function adalah blok kode yang menerima parameter, melakukan operasi, dan mengembalikan satu nilai.
+            Function dapat digunakan dalam query SQL seperti fungsi built-in lainnya.</p>
+          <h3>Perbedaan Function dan Stored Procedure:</h3>
+          <ul>
+            <li>Function HARUS mengembalikan nilai, Procedure tidak wajib</li>
+            <li>Function dapat digunakan dalam SELECT statement</li>
+            <li>Function tidak dapat mengubah data (INSERT, UPDATE, DELETE)</li>
+            <li>Procedure dapat memiliki parameter OUT, Function tidak</li>
+            <li>Function dipanggil dalam expression, Procedure dengan CALL</li>
+          </ul>
+          <h3>Sintaks Dasar:</h3>
+          <div class="code-block"><span class="keyword">CREATE FUNCTION</span> nama_function (parameter)<br><span
+              class="keyword">RETURNS</span> tipe_data<br><span class="keyword">DETERMINISTIC</span><br><span
+              class="keyword">BEGIN</span><br>
+            &nbsp;&nbsp;<span class="comment">-- SQL statements</span><br>
+            &nbsp;&nbsp;<span class="keyword">RETURN</span> nilai;<br><span class="keyword">END</span>;
+          </div>
+          <div class="example-box">
+            <h4>Contoh 1: Function Sederhana</h4>
+            <div class="code-block"><span class="keyword">DELIMITER</span> //<br><span class="keyword">CREATE
+                FUNCTION</span> CalculateBonus(salary <span class="keyword">DECIMAL</span>(10,2))<br><span
+                class="keyword">RETURNS DECIMAL</span>(10,2)<br><span class="keyword">DETERMINISTIC</span><br><span
+                class="keyword">BEGIN</span><br>
+              &nbsp;&nbsp;<span class="keyword">DECLARE</span> bonus <span class="keyword">DECIMAL</span>(10,2);<br>
+              &nbsp;&nbsp;<span class="keyword">SET</span> bonus = salary * 0.15; <span class="comment">-- Bonus
+                15%</span><br>
+              &nbsp;&nbsp;<span class="keyword">RETURN</span> bonus;<br><span class="keyword">END</span> //<br><span
+                class="keyword">DELIMITER</span> ;<br><br><span class="comment">-- Cara menggunakan:</span><br><span
+                class="keyword">SELECT</span> employee_name, salary,<br>
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CalculateBonus(salary) <span class="keyword">AS</span>
+              bonus<br><span class="keyword">FROM</span> employees;
+            </div>
+          </div>
+          <div class="example-box">
+            <h4>Contoh 2: Function dengan Kondisi</h4>
+            <div class="code-block"><span class="keyword">DELIMITER</span> //<br><span class="keyword">CREATE
+                FUNCTION</span> GetEmployeeGrade(salary <span class="keyword">DECIMAL</span>(10,2))<br><span
+                class="keyword">RETURNS VARCHAR</span>(10)<br><span class="keyword">DETERMINISTIC</span><br><span
+                class="keyword">BEGIN</span><br>
+              &nbsp;&nbsp;<span class="keyword">DECLARE</span> grade <span class="keyword">VARCHAR</span>(10);<br>
+              &nbsp;&nbsp;<span class="keyword">IF</span> salary &gt;= 10000000 <span class="keyword">THEN</span><br>
+              &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">SET</span> grade = <span class="string">'A'</span>;<br>
+              &nbsp;&nbsp;<span class="keyword">ELSEIF</span> salary &gt;= 7000000 <span class="keyword">THEN</span><br>
+              &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">SET</span> grade = <span class="string">'B'</span>;<br>
+              &nbsp;&nbsp;<span class="keyword">ELSEIF</span> salary &gt;= 5000000 <span class="keyword">THEN</span><br>
+              &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">SET</span> grade = <span class="string">'C'</span>;<br>
+              &nbsp;&nbsp;<span class="keyword">ELSE</span><br>
+              &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">SET</span> grade = <span class="string">'D'</span>;<br>
+              &nbsp;&nbsp;<span class="keyword">END IF</span>;<br>
+              &nbsp;&nbsp;<span class="keyword">RETURN</span> grade;<br><span class="keyword">END</span> //<br><span
+                class="keyword">DELIMITER</span> ;<br><br><span class="comment">-- Cara menggunakan:</span><br><span
+                class="keyword">SELECT</span> employee_name, salary,<br>
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GetEmployeeGrade(salary) <span class="keyword">AS</span>
+              grade<br><span class="keyword">FROM</span> employees;
+            </div>
+          </div>
+          <div class="example-box">
+            <h4>Contoh 3: Function dengan Query</h4>
+            <div class="code-block"><span class="keyword">DELIMITER</span> //<br><span class="keyword">CREATE
+                FUNCTION</span> GetDepartmentName(dept_id <span class="keyword">INT</span>)<br><span
+                class="keyword">RETURNS VARCHAR</span>(100)<br><span class="keyword">DETERMINISTIC</span><br><span
+                class="keyword">BEGIN</span><br>
+              &nbsp;&nbsp;<span class="keyword">DECLARE</span> dept_name <span class="keyword">VARCHAR</span>(100);<br>
+              &nbsp;&nbsp;<span class="keyword">SELECT</span> department_name <span class="keyword">INTO</span>
+              dept_name<br>
+              &nbsp;&nbsp;<span class="keyword">FROM</span> departments<br>
+              &nbsp;&nbsp;<span class="keyword">WHERE</span> department_id = dept_id;<br>
+              &nbsp;&nbsp;<span class="keyword">RETURN</span> dept_name;<br><span class="keyword">END</span> //<br><span
+                class="keyword">DELIMITER</span> ;<br><br><span class="comment">-- Cara menggunakan:</span><br><span
+                class="keyword">SELECT</span> employee_name,<br>
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GetDepartmentName(department_id) <span class="keyword">AS</span>
+              department<br><span class="keyword">FROM</span> employees;
+            </div>
+          </div>
+        </div>
+      </div><!-- Trigger Tab -->
+      <div id="trigger" class="tab-content">
+        <h2 class="section-title" id="trigger-title">Trigger</h2>
+        <div class="material-section">
+          <h3>Apa itu Trigger?</h3>
+          <p>Trigger adalah prosedur yang dijalankan secara otomatis ketika terjadi event tertentu pada tabel (INSERT,
+            UPDATE, DELETE). Trigger berguna untuk menjaga integritas data dan melakukan audit.</p>
+          <h3>Jenis-jenis Trigger:</h3>
+          <ul>
+            <li><strong>BEFORE INSERT:</strong> Dijalankan sebelum data dimasukkan</li>
+            <li><strong>AFTER INSERT:</strong> Dijalankan setelah data dimasukkan</li>
+            <li><strong>BEFORE UPDATE:</strong> Dijalankan sebelum data diupdate</li>
+            <li><strong>AFTER UPDATE:</strong> Dijalankan setelah data diupdate</li>
+            <li><strong>BEFORE DELETE:</strong> Dijalankan sebelum data dihapus</li>
+            <li><strong>AFTER DELETE:</strong> Dijalankan setelah data dihapus</li>
+          </ul>
+          <h3>Sintaks Dasar:</h3>
+          <div class="code-block"><span class="keyword">CREATE TRIGGER</span> nama_trigger<br><span
+              class="keyword">BEFORE/AFTER INSERT/UPDATE/DELETE</span><br><span class="keyword">ON</span>
+            nama_tabel<br><span class="keyword">FOR EACH ROW</span><br><span class="keyword">BEGIN</span><br>
+            &nbsp;&nbsp;<span class="comment">-- SQL statements</span><br><span class="keyword">END</span>;
+          </div>
+          <div class="example-box">
+            <h4>Contoh 1: BEFORE INSERT Trigger</h4>
+            <div class="code-block"><span class="keyword">DELIMITER</span> //<br><span class="keyword">CREATE
+                TRIGGER</span> before_employee_insert<br><span class="keyword">BEFORE INSERT ON</span>
+              employees<br><span class="keyword">FOR EACH ROW</span><br><span class="keyword">BEGIN</span><br>
+              &nbsp;&nbsp;<span class="comment">-- Set tanggal otomatis</span><br>
+              &nbsp;&nbsp;<span class="keyword">SET NEW</span>.created_date = <span class="keyword">NOW</span>();<br>
+              &nbsp;&nbsp;<span class="comment">-- Validasi gaji minimum</span><br>
+              &nbsp;&nbsp;<span class="keyword">IF NEW</span>.salary &lt; 3000000 <span class="keyword">THEN</span><br>
+              &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">SET NEW</span>.salary = 3000000;<br>
+              &nbsp;&nbsp;<span class="keyword">END IF</span>;<br><span class="keyword">END</span> //<br><span
+                class="keyword">DELIMITER</span> ;
+            </div>
+            <p style="margin-top: 15px; font-weight: 600; color: #667eea;">📝 Penggunaan:</p>
+            <div class="code-block"><span class="comment">-- Coba insert dengan gaji di bawah minimum</span><br><span
+                class="keyword">INSERT INTO</span> employees<br>
+              (employee_name, email, department_id, salary, hire_date)<br><span class="keyword">VALUES</span><br>
+              (<span class="string">'Budi Santoso'</span>, <span class="string">'budi@email.com'</span>, 1, 2500000,
+              <span class="string">'2024-01-15'</span>);<br><br><span class="comment">-- Cek hasilnya</span><br><span
+                class="keyword">SELECT</span> employee_name, salary, created_date<br><span class="keyword">FROM</span>
+              employees<br><span class="keyword">WHERE</span> employee_name = <span class="string">'Budi
+                Santoso'</span>;
+            </div>
+            <p style="margin-top: 15px; font-weight: 600; color: #28a745;">✅ Hasil:</p>
+            <div class="code-block">
+              +---------------+------------+---------------------+<br>
+              | employee_name | salary | created_date |<br>
+              +---------------+------------+---------------------+<br>
+              | Budi Santoso | 3000000.00 | 2024-01-15 10:30:45 |<br>
+              +---------------+------------+---------------------+<br><span class="comment">-- Gaji otomatis dinaikkan
+                ke 3 juta!</span><br><span class="comment">-- created_date otomatis terisi!</span>
+            </div>
+          </div>
+          <div class="example-box">
+            <h4>Contoh 2: AFTER INSERT Trigger untuk Audit</h4>
+            <div class="code-block"><span class="keyword">DELIMITER</span> //<br><span class="keyword">CREATE
+                TRIGGER</span> after_employee_insert<br><span class="keyword">AFTER INSERT ON</span> employees<br><span
+                class="keyword">FOR EACH ROW</span><br><span class="keyword">BEGIN</span><br>
+              &nbsp;&nbsp;<span class="comment">-- Catat ke tabel audit</span><br>
+              &nbsp;&nbsp;<span class="keyword">INSERT INTO</span> employee_audit<br>
+              &nbsp;&nbsp;(employee_id, action, action_date)<br>
+              &nbsp;&nbsp;<span class="keyword">VALUES</span><br>
+              &nbsp;&nbsp;(<span class="keyword">NEW</span>.employee_id, <span class="string">'INSERT'</span>, <span
+                class="keyword">NOW</span>());<br><span class="keyword">END</span> //<br><span
+                class="keyword">DELIMITER</span> ;
+            </div>
+            <p style="margin-top: 15px; font-weight: 600; color: #667eea;">📝 Penggunaan:</p>
+            <div class="code-block"><span class="comment">-- Insert karyawan baru</span><br><span class="keyword">INSERT
+                INTO</span> employees<br>
+              (employee_name, email, department_id, salary, hire_date)<br><span class="keyword">VALUES</span><br>
+              (<span class="string">'Siti Aminah'</span>, <span class="string">'siti@email.com'</span>, 2, 5500000,
+              <span class="string">'2024-01-20'</span>);<br><br><span class="comment">-- Cek tabel audit</span><br><span
+                class="keyword">SELECT</span> * <span class="keyword">FROM</span> employee_audit<br><span
+                class="keyword">ORDER BY</span> action_date <span class="keyword">DESC</span> <span
+                class="keyword">LIMIT</span> 1;
+            </div>
+            <p style="margin-top: 15px; font-weight: 600; color: #28a745;">✅ Hasil:</p>
+            <div class="code-block">
+              +----------+-------------+--------+---------------------+<br>
+              | audit_id | employee_id | action | action_date |<br>
+              +----------+-------------+--------+---------------------+<br>
+              | 15 | 105 | INSERT | 2024-01-20 14:22:10 |<br>
+              +----------+-------------+--------+---------------------+<br><span class="comment">-- Audit otomatis
+                tercatat setelah insert!</span>
+            </div>
+          </div>
+          <div class="example-box">
+            <h4>Contoh 3: BEFORE UPDATE Trigger</h4>
+            <div class="code-block"><span class="keyword">DELIMITER</span> //<br><span class="keyword">CREATE
+                TRIGGER</span> before_employee_update<br><span class="keyword">BEFORE UPDATE ON</span>
+              employees<br><span class="keyword">FOR EACH ROW</span><br><span class="keyword">BEGIN</span><br>
+              &nbsp;&nbsp;<span class="comment">-- Simpan nilai lama ke history</span><br>
+              &nbsp;&nbsp;<span class="keyword">IF OLD</span>.salary != <span class="keyword">NEW</span>.salary <span
+                class="keyword">THEN</span><br>
+              &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">INSERT INTO</span> salary_history<br>
+              &nbsp;&nbsp;&nbsp;&nbsp;(employee_id, old_salary, new_salary, change_date)<br>
+              &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">VALUES</span><br>
+              &nbsp;&nbsp;&nbsp;&nbsp;(<span class="keyword">OLD</span>.employee_id, <span
+                class="keyword">OLD</span>.salary, <span class="keyword">NEW</span>.salary, <span
+                class="keyword">NOW</span>());<br>
+              &nbsp;&nbsp;<span class="keyword">END IF</span>;<br>
+              &nbsp;&nbsp;<span class="comment">-- Update modified date</span><br>
+              &nbsp;&nbsp;<span class="keyword">SET NEW</span>.modified_date = <span
+                class="keyword">NOW</span>();<br><span class="keyword">END</span> //<br><span
+                class="keyword">DELIMITER</span> ;
+            </div>
+            <p style="margin-top: 15px; font-weight: 600; color: #667eea;">📝 Penggunaan:</p>
+            <div class="code-block"><span class="comment">-- Update gaji karyawan</span><br><span
+                class="keyword">UPDATE</span> employees<br><span class="keyword">SET</span> salary = 6500000<br><span
+                class="keyword">WHERE</span> employee_id = 105;<br><br><span class="comment">-- Cek history perubahan
+                gaji</span><br><span class="keyword">SELECT</span> * <span class="keyword">FROM</span>
+              salary_history<br><span class="keyword">WHERE</span> employee_id = 105<br><span class="keyword">ORDER
+                BY</span> change_date <span class="keyword">DESC</span>;
+            </div>
+            <p style="margin-top: 15px; font-weight: 600; color: #28a745;">✅ Hasil:</p>
+            <div class="code-block">
+              +------------+-------------+------------+------------+---------------------+<br>
+              | history_id | employee_id | old_salary | new_salary | change_date |<br>
+              +------------+-------------+------------+------------+---------------------+<br>
+              | 8 | 105 | 5500000.00 | 6500000.00 | 2024-01-21 09:15:30 |<br>
+              +------------+-------------+------------+------------+---------------------+<br><span class="comment">--
+                History perubahan gaji tercatat!</span><br><span class="comment">-- modified_date juga otomatis
+                terupdate!</span>
+            </div>
+          </div>
+          <div class="example-box">
+            <h4>Contoh 4: AFTER DELETE Trigger</h4>
+            <div class="code-block"><span class="keyword">DELIMITER</span> //<br><span class="keyword">CREATE
+                TRIGGER</span> after_employee_delete<br><span class="keyword">AFTER DELETE ON</span> employees<br><span
+                class="keyword">FOR EACH ROW</span><br><span class="keyword">BEGIN</span><br>
+              &nbsp;&nbsp;<span class="comment">-- Backup data yang dihapus</span><br>
+              &nbsp;&nbsp;<span class="keyword">INSERT INTO</span> deleted_employees<br>
+              &nbsp;&nbsp;(employee_id, employee_name, salary, deleted_date)<br>
+              &nbsp;&nbsp;<span class="keyword">VALUES</span><br>
+              &nbsp;&nbsp;(<span class="keyword">OLD</span>.employee_id, <span
+                class="keyword">OLD</span>.employee_name,<br>
+              &nbsp;&nbsp;&nbsp;<span class="keyword">OLD</span>.salary, <span class="keyword">NOW</span>());<br><span
+                class="keyword">END</span> //<br><span class="keyword">DELIMITER</span> ;
+            </div>
+            <p style="margin-top: 15px; font-weight: 600; color: #667eea;">📝 Penggunaan:</p>
+            <div class="code-block"><span class="comment">-- Hapus karyawan</span><br><span class="keyword">DELETE
+                FROM</span> employees<br><span class="keyword">WHERE</span> employee_id = 103;<br><br><span
+                class="comment">-- Cek backup data yang dihapus</span><br><span class="keyword">SELECT</span> * <span
+                class="keyword">FROM</span> deleted_employees<br><span class="keyword">ORDER BY</span> deleted_date
+              <span class="keyword">DESC</span> <span class="keyword">LIMIT</span> 1;
+            </div>
+            <p style="margin-top: 15px; font-weight: 600; color: #28a745;">✅ Hasil:</p>
+            <div class="code-block">
+              +-------------+----------------+------------+---------------------+<br>
+              | employee_id | employee_name | salary | deleted_date |<br>
+              +-------------+----------------+------------+---------------------+<br>
+              | 103 | Ahmad Wijaya | 7200000.00 | 2024-01-22 11:45:20 |<br>
+              +-------------+----------------+------------+---------------------+<br><span class="comment">-- Data yang
+                dihapus otomatis dibackup!</span><br><span class="comment">-- Bisa di-restore jika diperlukan!</span>
+            </div>
+          </div>
+        </div>
+      </div><!-- DCL Tab -->
+      <div id="dcl" class="tab-content">
+        <h2 class="section-title" id="dcl-title">DCL & Hak Akses User</h2>
+        <div class="material-section">
+          <h3>Apa itu DCL?</h3>
+          <p>DCL (Data Control Language) adalah perintah SQL yang digunakan untuk mengontrol akses dan izin (privileges)
+            pengguna terhadap database dan objek-objek di dalamnya (tabel, view, procedure, dll). DCL sangat krusial
+            untuk keamanan data.</p>
+
+          <h3>Perintah Utama DCL:</h3>
+          <ul>
+            <li><strong>GRANT:</strong> Memberikan hak akses kepada user.</li>
+            <li><strong>REVOKE:</strong> Mencabut hak akses dari user.</li>
+          </ul>
+
+          <h3>Manajemen User (Prasyarat)</h3>
+          <p>Sebelum memberikan hak akses, kita perlu membuat user terlebih dahulu.</p>
+          <div class="code-block"><span class="keyword">CREATE USER</span> 'nama_user'@'localhost' <span
+              class="keyword">IDENTIFIED BY</span> 'password123';<br>
+            <span class="keyword">DROP USER</span> 'nama_user'@'localhost'; <span class="comment">-- Menghapus
+              user</span>
+          </div>
+
+          <h3>Studi Kasus: Sistem Toko "Maju Jaya"</h3>
+          <p>Dalam sistem toko ini, terdapat 3 peran (role) yang membutuhkan hak akses berbeda:</p>
+          <ol>
+            <li><strong>Super Admin:</strong> Memiliki akses penuh ke seluruh database.</li>
+            <li><strong>Kasir:</strong> Hanya bisa melihat stok barang dan input transaksi penjualan. Tidak boleh
+              menghapus data barang atau mengubah harga.</li>
+            <li><strong>Auditor:</strong> Hanya bisa melihat (view) data untuk keperluan audit, tidak bisa mengubah data
+              apapun.</li>
+          </ol>
+
+          <div class="example-box">
+            <h4>1. Implementasi Super Admin</h4>
+            <div class="code-block"><span class="comment">-- Membuat user admin</span><br>
+              <span class="keyword">CREATE USER</span> 'admin_toko'@'localhost' <span class="keyword">IDENTIFIED
+                BY</span> 'adminpass';<br><br>
+              <span class="comment">-- Memberikan semua hak akses (ALL PRIVILEGES)</span><br>
+              <span class="keyword">GRANT ALL PRIVILEGES ON</span> toko_db.* <span class="keyword">TO</span>
+              'admin_toko'@'localhost';<br><br>
+              <span class="comment">-- Menerapkan perubahan</span><br>
+              <span class="keyword">FLUSH PRIVILEGES</span>;
+            </div>
+          </div>
+
+          <div class="example-box">
+            <h4>2. Implementasi Kasir (Akses Terbatas)</h4>
+            <div class="code-block"><span class="comment">-- Membuat user kasir</span><br>
+              <span class="keyword">CREATE USER</span> 'kasir_budi'@'localhost' <span class="keyword">IDENTIFIED
+                BY</span> 'kasir123';<br><br>
+              <span class="comment">-- Kasir hanya butuh SELECT (lihat barang) dan INSERT (input transaksi)</span><br>
+              <span class="keyword">GRANT SELECT, INSERT ON</span> toko_db.transaksi <span class="keyword">TO</span>
+              'kasir_budi'@'localhost';<br>
+              <span class="keyword">GRANT SELECT ON</span> toko_db.barang <span class="keyword">TO</span>
+              'kasir_budi'@'localhost';<br><br>
+              <span class="comment">-- Cek hak akses yang dimiliki</span><br>
+              <span class="keyword">SHOW GRANTS FOR</span> 'kasir_budi'@'localhost';
+            </div>
+            <p style="margin-top: 10px;">Jika kasir mencoba menghapus data (DELETE), database akan menolak akses
+              tersebut.</p>
+          </div>
+
+          <div class="example-box">
+            <h4>3. Implementasi Auditor (Read Only)</h4>
+            <div class="code-block"><span class="comment">-- Membuat user auditor</span><br>
+              <span class="keyword">CREATE USER</span> 'auditor_pusat'@'localhost' <span class="keyword">IDENTIFIED
+                BY</span> 'auditpass';<br><br>
+              <span class="comment">-- Memberikan akses SELECT ke semua tabel di database toko</span><br>
+              <span class="keyword">GRANT SELECT ON</span> toko_db.* <span class="keyword">TO</span>
+              'auditor_pusat'@'localhost';
+            </div>
+          </div>
+
+          <div class="example-box">
+            <h4>4. Mencabut Hak Akses (REVOKE)</h4>
+            <p>Misalkan kasir Budi dipindah ke bagian gudang dan tidak boleh lagi input transaksi, hanya boleh lihat
+              stok.</p>
+            <div class="code-block"><span class="comment">-- Mencabut akses INSERT pada tabel transaksi</span><br>
+              <span class="keyword">REVOKE INSERT ON</span> toko_db.transaksi <span class="keyword">FROM</span>
+              'kasir_budi'@'localhost';<br><br>
+              <span class="comment">-- Sekarang Budi hanya bisa SELECT pada tabel transaksi dan barang</span>
+            </div>
+          </div>
+
+          <h3>Daftar Privilege Umum:</h3>
+          <ul>
+            <li><code>ALL PRIVILEGES</code>: Semua akses.</li>
+            <li><code>SELECT</code>: Membaca data.</li>
+            <li><code>INSERT</code>: Menambah data.</li>
+            <li><code>UPDATE</code>: Mengubah data.</li>
+            <li><code>DELETE</code>: Menghapus data.</li>
+            <li><code>EXECUTE</code>: Menjalankan Stored Procedure/Function.</li>
+            <li><code>CREATE, DROP</code>: Membuat/menghapus database/tabel.</li>
+          </ul>
+        </div>
+      </div><!-- Practice Tab -->
+      <div id="practice" class="tab-content">
+        <h2 class="section-title" id="practice-title">Latihan SQL</h2>
+        <div class="schema-box">
+          <h4>📊 Skema Database untuk Latihan</h4>
+          <p>Gunakan skema database berikut untuk mengerjakan latihan:</p>
+          <div class="table-schema">
+            <h5>Tabel: employees</h5>
+            <div class="code-block"><span class="keyword">CREATE TABLE</span> employees (<br>
+              &nbsp;&nbsp;employee_id <span class="keyword">INT PRIMARY KEY AUTO_INCREMENT</span>,<br>
+              &nbsp;&nbsp;employee_name <span class="keyword">VARCHAR</span>(100) <span class="keyword">NOT
+                NULL</span>,<br>
+              &nbsp;&nbsp;email <span class="keyword">VARCHAR</span>(100) <span class="keyword">UNIQUE</span>,<br>
+              &nbsp;&nbsp;department_id <span class="keyword">INT</span>,<br>
+              &nbsp;&nbsp;salary <span class="keyword">DECIMAL</span>(10,2),<br>
+              &nbsp;&nbsp;hire_date <span class="keyword">DATE</span>,<br>
+              &nbsp;&nbsp;created_date <span class="keyword">DATETIME</span>,<br>
+              &nbsp;&nbsp;modified_date <span class="keyword">DATETIME</span><br>
+              );
+            </div>
+          </div>
+          <div class="table-schema">
+            <h5>Tabel: departments</h5>
+            <div class="code-block"><span class="keyword">CREATE TABLE</span> departments (<br>
+              &nbsp;&nbsp;department_id <span class="keyword">INT PRIMARY KEY AUTO_INCREMENT</span>,<br>
+              &nbsp;&nbsp;department_name <span class="keyword">VARCHAR</span>(100) <span class="keyword">NOT
+                NULL</span>,<br>
+              &nbsp;&nbsp;location <span class="keyword">VARCHAR</span>(100)<br>
+              );
+            </div>
+          </div>
+          <div class="table-schema">
+            <h5>Tabel: employee_audit</h5>
+            <div class="code-block"><span class="keyword">CREATE TABLE</span> employee_audit (<br>
+              &nbsp;&nbsp;audit_id <span class="keyword">INT PRIMARY KEY AUTO_INCREMENT</span>,<br>
+              &nbsp;&nbsp;employee_id <span class="keyword">INT</span>,<br>
+              &nbsp;&nbsp;action <span class="keyword">VARCHAR</span>(50),<br>
+              &nbsp;&nbsp;action_date <span class="keyword">DATETIME</span><br>
+              );
+            </div>
+          </div>
+          <div class="table-schema">
+            <h5>Tabel: salary_history</h5>
+            <div class="code-block"><span class="keyword">CREATE TABLE</span> salary_history (<br>
+              &nbsp;&nbsp;history_id <span class="keyword">INT PRIMARY KEY AUTO_INCREMENT</span>,<br>
+              &nbsp;&nbsp;employee_id <span class="keyword">INT</span>,<br>
+              &nbsp;&nbsp;old_salary <span class="keyword">DECIMAL</span>(10,2),<br>
+              &nbsp;&nbsp;new_salary <span class="keyword">DECIMAL</span>(10,2),<br>
+              &nbsp;&nbsp;change_date <span class="keyword">DATETIME</span><br>
+              );
+            </div>
+          </div>
+        </div>
+        <div class="practice-section">
+          <h3>Latihan SQL JOIN</h3>
+          <div class="exercise-card">
+            <h4>Latihan 1: INNER JOIN</h4>
+            <p><strong>Soal:</strong> Tampilkan nama karyawan (<code>employee_name</code>) beserta nama departemennya
+              (<code>department_name</code>) dari tabel <code>employees</code> dan <code>departments</code>.</p>
+            <button class="hint-button" onclick="toggleHint('hint_j1')">💡 Lihat Petunjuk</button>
+            <div id="hint_j1" class="hint-content">
+              <p><strong>Petunjuk:</strong></p>
+              <ul>
+                <li>Gunakan <code>INNER JOIN</code> untuk menghubungkan kedua tabel.</li>
+                <li>Kondisi join: <code>employees.department_id = departments.department_id</code></li>
+              </ul>
+            </div>
+          </div>
+          <div class="exercise-card">
+            <h4>Latihan 2: Mencari Karyawan Tanpa Departemen</h4>
+            <p><strong>Soal:</strong> Tampilkan semua nama karyawan, termasuk yang belum memiliki departemen
+              (department_id NULL). Jika ada karyawan tanpa departemen, kolom nama departemen harus berisi NULL.</p>
+            <button class="hint-button" onclick="toggleHint('hint_j2')">💡 Lihat Petunjuk</button>
+            <div id="hint_j2" class="hint-content">
+              <p><strong>Petunjuk:</strong></p>
+              <ul>
+                <li>Gunakan <code>LEFT JOIN</code> dengan tabel <code>employees</code> di sebelah kiri.</li>
+                <li>Ini akan mengambil semua data karyawan walau tidak ada kecocokan di tabel departments.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="practice-section">
+          <h3>Latihan Stored Procedure</h3>
+          <div class="exercise-card">
+            <h4>Latihan 3: Procedure Dasar</h4>
+            <p><strong>Soal:</strong> Buatlah stored procedure bernama <code>GetEmployeesByDepartment</code> yang
+              menerima parameter <code>dept_id</code> dan menampilkan semua karyawan dari departemen tersebut.</p>
+            <button class="hint-button" onclick="toggleHint('hint1')">💡 Lihat Petunjuk</button>
+            <div id="hint1" class="hint-content">
+              <p><strong>Petunjuk:</strong></p>
+              <ul>
+                <li>Gunakan parameter IN untuk menerima department_id</li>
+                <li>SELECT data dari tabel employees dengan WHERE clause</li>
+                <li>Jangan lupa gunakan DELIMITER</li>
+              </ul>
+            </div>
+          </div>
+          <div class="exercise-card">
+            <h4>Latihan 4: Procedure dengan OUT Parameter</h4>
+            <p><strong>Soal:</strong> Buatlah stored procedure <code>GetAverageSalaryByDept</code> yang menerima
+              <code>dept_id</code> sebagai input dan mengembalikan rata-rata gaji departemen tersebut melalui parameter
+              OUT.
+            </p><button class="hint-button" onclick="toggleHint('hint2')">💡 Lihat Petunjuk</button>
+            <div id="hint2" class="hint-content">
+              <p><strong>Petunjuk:</strong></p>
+              <ul>
+                <li>Gunakan parameter IN untuk dept_id dan OUT untuk avg_salary</li>
+                <li>Gunakan fungsi AVG() dan SELECT INTO</li>
+                <li>Panggil dengan CALL dan gunakan variabel @</li>
+              </ul>
+            </div>
+          </div>
+          <div class="exercise-card">
+            <h4>Latihan 5: Procedure dengan Logika Kompleks</h4>
+            <p><strong>Soal:</strong> Buatlah stored procedure <code>UpdateEmployeeSalary</code> yang menerima
+              <code>emp_id</code> dan <code>percentage</code>. Procedure ini harus menaikkan gaji karyawan sesuai
+              persentase, tetapi tidak boleh melebihi 20% dari gaji saat ini.
+            </p><button class="hint-button" onclick="toggleHint('hint3')">💡 Lihat Petunjuk</button>
+            <div id="hint3" class="hint-content">
+              <p><strong>Petunjuk:</strong></p>
+              <ul>
+                <li>Gunakan DECLARE untuk variabel lokal</li>
+                <li>SELECT current salary INTO variabel</li>
+                <li>Gunakan IF untuk validasi persentase maksimal 20%</li>
+                <li>UPDATE salary dengan nilai baru</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="practice-section">
+          <h3>Latihan Function</h3>
+          <div class="exercise-card">
+            <h4>Latihan 6: Function Sederhana</h4>
+            <p><strong>Soal:</strong> Buatlah function <code>CalculateYearsOfService</code> yang menerima
+              <code>hire_date</code> dan mengembalikan jumlah tahun bekerja karyawan tersebut.
+            </p><button class="hint-button" onclick="toggleHint('hint4')">💡 Lihat Petunjuk</button>
+            <div id="hint4" class="hint-content">
+              <p><strong>Petunjuk:</strong></p>
+              <ul>
+                <li>Gunakan fungsi TIMESTAMPDIFF() atau YEAR()</li>
+                <li>Return type adalah INT</li>
+                <li>Hitung selisih antara NOW() dan hire_date</li>
+              </ul>
+            </div>
+          </div>
+          <div class="exercise-card">
+            <h4>Latihan 7: Function dengan Kondisi</h4>
+            <p><strong>Soal:</strong> Buatlah function <code>GetEmployeeStatus</code> yang menerima <code>salary</code>
+              dan mengembalikan status: 'Senior' jika gaji &gt;= 8 juta, 'Junior' jika gaji &gt;= 5 juta, dan 'Trainee'
+              jika di bawah 5 juta.</p><button class="hint-button" onclick="toggleHint('hint5')">💡 Lihat
+              Petunjuk</button>
+            <div id="hint5" class="hint-content">
+              <p><strong>Petunjuk:</strong></p>
+              <ul>
+                <li>Gunakan IF-ELSEIF-ELSE statement</li>
+                <li>DECLARE variabel untuk menyimpan status</li>
+                <li>Return type adalah VARCHAR</li>
+              </ul>
+            </div>
+          </div>
+          <div class="exercise-card">
+            <h4>Latihan 8: Function dengan Query</h4>
+            <p><strong>Soal:</strong> Buatlah function <code>GetTotalEmployeesInDept</code> yang menerima
+              <code>dept_id</code> dan mengembalikan jumlah total karyawan di departemen tersebut yang memiliki gaji di
+              atas 6 juta.
+            </p><button class="hint-button" onclick="toggleHint('hint6')">💡 Lihat Petunjuk</button>
+            <div id="hint6" class="hint-content">
+              <p><strong>Petunjuk:</strong></p>
+              <ul>
+                <li>Gunakan SELECT COUNT() dengan WHERE clause</li>
+                <li>SELECT INTO untuk menyimpan hasil ke variabel</li>
+                <li>Filter berdasarkan department_id DAN salary</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="practice-section">
+          <h3>Latihan Trigger</h3>
+          <div class="exercise-card">
+            <h4>Latihan 9: BEFORE INSERT Trigger</h4>
+            <p><strong>Soal:</strong> Buatlah trigger yang secara otomatis mengisi kolom <code>created_date</code>
+              dengan tanggal dan waktu saat ini setiap kali ada data baru dimasukkan ke tabel employees.</p><button
+              class="hint-button" onclick="toggleHint('hint7')">💡 Lihat Petunjuk</button>
+            <div id="hint7" class="hint-content">
+              <p><strong>Petunjuk:</strong></p>
+              <ul>
+                <li>Gunakan BEFORE INSERT trigger</li>
+                <li>SET NEW.created_date = NOW()</li>
+                <li>Tidak perlu kondisi IF</li>
+              </ul>
+            </div>
+          </div>
+          <div class="exercise-card">
+            <h4>Latihan 10: AFTER INSERT Trigger untuk Audit</h4>
+            <p><strong>Soal:</strong> Buatlah trigger yang mencatat setiap penambahan karyawan baru ke tabel
+              <code>employee_audit</code> dengan action 'NEW_EMPLOYEE'.
+            </p><button class="hint-button" onclick="toggleHint('hint8')">💡 Lihat Petunjuk</button>
+            <div id="hint8" class="hint-content">
+              <p><strong>Petunjuk:</strong></p>
+              <ul>
+                <li>Gunakan AFTER INSERT trigger</li>
+                <li>INSERT INTO employee_audit</li>
+                <li>Gunakan NEW.employee_id untuk mendapatkan ID karyawan baru</li>
+              </ul>
+            </div>
+          </div>
+          <div class="exercise-card">
+            <h4>Latihan 11: BEFORE UPDATE Trigger dengan Validasi</h4>
+            <p><strong>Soal:</strong> Buatlah trigger yang mencegah penurunan gaji karyawan. Jika gaji baru lebih kecil
+              dari gaji lama, set gaji baru sama dengan gaji lama. Juga catat perubahan gaji ke tabel
+              <code>salary_history</code> jika ada kenaikan.
+            </p><button class="hint-button" onclick="toggleHint('hint9')">💡 Lihat Petunjuk</button>
+            <div id="hint9" class="hint-content">
+              <p><strong>Petunjuk:</strong></p>
+              <ul>
+                <li>Gunakan BEFORE UPDATE trigger</li>
+                <li>Bandingkan OLD.salary dengan NEW.salary</li>
+                <li>Gunakan IF untuk validasi dan INSERT ke history</li>
+                <li>SET NEW.salary jika perlu mencegah penurunan</li>
+              </ul>
+            </div>
+          </div>
+          <div class="exercise-card">
+            <h4>Latihan 12: Kombinasi Trigger</h4>
+            <p><strong>Soal:</strong> Buatlah dua trigger: satu BEFORE DELETE yang memvalidasi bahwa karyawan tidak bisa
+              dihapus jika gajinya di atas 10 juta (gunakan SIGNAL untuk error), dan satu AFTER DELETE yang membackup
+              data ke tabel deleted_employees.</p><button class="hint-button" onclick="toggleHint('hint10')">💡 Lihat
+              Petunjuk</button>
+            <div id="hint10" class="hint-content">
+              <p><strong>Petunjuk:</strong></p>
+              <ul>
+                <li>Trigger pertama: BEFORE DELETE dengan IF dan SIGNAL</li>
+                <li>SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'pesan error'</li>
+                <li>Trigger kedua: AFTER DELETE dengan INSERT</li>
+                <li>Gunakan OLD untuk mengakses data yang dihapus</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="practice-section">
+          <h3>Latihan DCL (Hak Akses)</h3>
+          <div class="exercise-card">
+            <h4>Latihan 13: Membuat User Baru (DCL)</h4>
+            <p><strong>Soal:</strong> Buatlah user database baru dengan username <code>'magang_dev'@'localhost'</code>
+              dan password <code>'rahasia123'</code>.</p>
+            <button class="hint-button" onclick="toggleHint('hint_d1')">💡 Lihat Petunjuk</button>
+            <div id="hint_d1" class="hint-content">
+              <p><strong>Petunjuk:</strong></p>
+              <ul>
+                <li>Gunakan perintah <code>CREATE USER</code>.</li>
+                <li>Sintaks: <code>CREATE USER 'user'@'host' IDENTIFIED BY 'password';</code></li>
+              </ul>
+            </div>
+          </div>
+          <div class="exercise-card">
+            <h4>Latihan 14: Memberikan Akses Baca (Read-Only)</h4>
+            <p><strong>Soal:</strong> Berikan hak akses kepada user <code>'magang_dev'</code> agar HANYA bisa melihat
+              data (SELECT) di tabel <code>employees</code>, tanpa bisa mengubah isinya.</p>
+            <button class="hint-button" onclick="toggleHint('hint_d2')">💡 Lihat Petunjuk</button>
+            <div id="hint_d2" class="hint-content">
+              <p><strong>Petunjuk:</strong></p>
+              <ul>
+                <li>Gunakan perintah <code>GRANT</code>.</li>
+                <li>Privilege yang dibutuhkan adalah <code>SELECT</code>.</li>
+                <li>Target: <code>ON employees TO 'magang_dev'@'localhost'</code>.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
   <script>
     const defaultConfig = {
       main_title: "SQL Learning Hub",
-      subtitle: "Pelajari Stored Procedure, Function, dan Trigger dengan Mudah",
+      subtitle: "Panduan Lengkap SQL: JOIN, Stored Procedure, Function, Trigger, dan DCL",
+      join_title: "SQL JOIN",
       procedure_title: "Stored Procedure",
       function_title: "Function",
       trigger_title: "Trigger",
+      dcl_title: "DCL & Hak Akses User",
       practice_title: "Latihan SQL"
     };
 
     function switchTab(tabName) {
       const tabs = document.querySelectorAll('.tab-content');
       const buttons = document.querySelectorAll('.tab-button');
-      
+
       tabs.forEach(tab => tab.classList.remove('active'));
       buttons.forEach(button => button.classList.remove('active'));
-      
+
       document.getElementById(tabName).classList.add('active');
       event.target.classList.add('active');
     }
@@ -750,9 +1219,12 @@
     async function onConfigChange(config) {
       document.getElementById('main-title').textContent = config.main_title || defaultConfig.main_title;
       document.getElementById('subtitle').textContent = config.subtitle || defaultConfig.subtitle;
+      document.getElementById('join-title').textContent = config.join_title || defaultConfig.join_title;
       document.getElementById('procedure-title').textContent = config.procedure_title || defaultConfig.procedure_title;
       document.getElementById('function-title').textContent = config.function_title || defaultConfig.function_title;
       document.getElementById('trigger-title').textContent = config.trigger_title || defaultConfig.trigger_title;
+
+      document.getElementById('dcl-title').textContent = config.dcl_title || defaultConfig.dcl_title;
       document.getElementById('practice-title').textContent = config.practice_title || defaultConfig.practice_title;
     }
 
@@ -769,13 +1241,17 @@
         mapToEditPanelValues: (config) => new Map([
           ["main_title", config.main_title || defaultConfig.main_title],
           ["subtitle", config.subtitle || defaultConfig.subtitle],
+          ["join_title", config.join_title || defaultConfig.join_title],
           ["procedure_title", config.procedure_title || defaultConfig.procedure_title],
           ["function_title", config.function_title || defaultConfig.function_title],
           ["trigger_title", config.trigger_title || defaultConfig.trigger_title],
+          ["dcl_title", config.dcl_title || defaultConfig.dcl_title],
           ["practice_title", config.practice_title || defaultConfig.practice_title]
         ])
       });
     }
   </script>
- <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'99c13bda372e1e3f',t:'MTc2MjczMjQ1MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+  <script>(function () { function c() { var b = a.contentDocument || a.contentWindow.document; if (b) { var d = b.createElement('script'); d.innerHTML = "window.__CF$cv$params={r:'99c13bda372e1e3f',t:'MTc2MjczMjQ1MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);"; b.getElementsByTagName('head')[0].appendChild(d) } } if (document.body) { var a = document.createElement('iframe'); a.height = 1; a.width = 1; a.style.position = 'absolute'; a.style.top = 0; a.style.left = 0; a.style.border = 'none'; a.style.visibility = 'hidden'; document.body.appendChild(a); if ('loading' !== document.readyState) c(); else if (window.addEventListener) document.addEventListener('DOMContentLoaded', c); else { var e = document.onreadystatechange || function () { }; document.onreadystatechange = function (b) { e(b); 'loading' !== document.readyState && (document.onreadystatechange = e, c()) } } } })();</script>
+</body>
+
 </html>
